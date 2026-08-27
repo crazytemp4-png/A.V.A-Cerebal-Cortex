@@ -1,0 +1,6 @@
+config/ava.env
+__pycache__/
+*.pyc
+data/*
+*.log
+.venv/
